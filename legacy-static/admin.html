@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Portofolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><div class="wrap"><b>Admin</b><a href="index.html">← Lihat situs</a></div></nav>
+<main class="wrap">
+  <div class="tabs" id="tabs">
+    <button class="chip on" data-p="profile">Profil</button>
+    <button class="chip" data-p="projects">Proyek</button>
+    <button class="chip" data-p="skills">Keahlian</button>
+    <button class="chip" data-p="experience">Pengalaman</button>
+    <button class="chip" data-p="data">Data</button>
+  </div>
+  <div class="panel on" id="profile"></div>
+  <div class="panel" id="projects"></div>
+  <div class="panel" id="skills"></div>
+  <div class="panel" id="experience"></div>
+  <div class="panel" id="data">
+    <p class="empty">Data tersimpan di browser ini (localStorage). Ekspor JSON untuk cadangan atau pindah perangkat.</p>
+    <p><button class="btn" id="exp">Tampilkan JSON</button>
+    <label class="btn alt" style="display:inline-block;margin:0 6px">Impor JSON<input type="file" id="imp" accept=".json" hidden></label>
+    <button class="btn del" id="rst">Reset ke contoh</button></p>
+    <div id="out" hidden><textarea id="json" readonly style="min-height:200px"></textarea><p><button class="btn alt" id="cp">Salin</button></p></div>
+  </div>
+</main>
+<div class="toast" id="toast">Tersimpan</div>
+<script src="js/store.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
