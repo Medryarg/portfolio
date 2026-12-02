@@ -16,7 +16,7 @@ export const experience: Experience[] = [
   {
     id: "pijar-malinau",
     role: "Graphic Designer",
-    company: "Pijar Mediatama Grup",
+    company: "Pijar Mediatama Group",
     employment: "Full-time",
     start: "2022-12",
     end: null,
